@@ -37,7 +37,7 @@
     "status": "completed"
   },
   "timing": {
-    "measured_at": "2026-12-19T23:58:58.067277-08:00",
+    "measured_at": "2026-12-20T00:00:02.408184-08:00",
     "steps": [
       {
         "step": 1,
@@ -84,7 +84,7 @@
         "eta_basis": "unavailable"
       }
     ],
-    "elapsed_seconds": 4431094,
+    "elapsed_seconds": 4431158,
     "eta_seconds": null,
     "eta_basis": "20 previous completed iteration(s)"
   },
@@ -137,6 +137,6 @@
   "daily_budget": {
     "remaining_usd": 70.0,
     "reserved_usd": 0,
-    "reset_at": "2026-12-20T08:00:00+00:00"
+    "reset_at": "2026-12-21T08:00:00+00:00"
   }
 }

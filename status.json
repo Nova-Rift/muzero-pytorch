@@ -37,7 +37,7 @@
     "status": "completed"
   },
   "timing": {
-    "measured_at": "2026-12-28T01:20:12.481369-08:00",
+    "measured_at": "2026-12-28T01:21:16.518323-08:00",
     "steps": [
       {
         "step": 1,
@@ -84,7 +84,7 @@
         "eta_basis": "unavailable"
       }
     ],
-    "elapsed_seconds": 5127168,
+    "elapsed_seconds": 5127232,
     "eta_seconds": null,
     "eta_basis": "20 previous completed iteration(s)"
   },
